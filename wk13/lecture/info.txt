@@ -1,0 +1,31 @@
+Threads
+
+A thread is an independent sequence of execution within a process
+
+Python creates the MAIN thread
+
+
+The moving process.
+    One person that controls what tasks to be done
+    Multiple people that execute the tasks at the same
+
+Without threading, operations execute one after another
+
+Process: An executing program
+         its own memory/resources
+         can have multiple threads
+
+ Thread: belongs to a process & executes within process
+         shares memory
+
+
+
+Threads have a Life Cycle
+
+State                   Description
+
+New                     threading.Thread()  => created but not start()-ed
+Runnable                creating and could start running
+Running                 currently executing
+Waiting                 waiting for an operation    what method call puts a thread in waiting state?
+Terminated              no longer running
