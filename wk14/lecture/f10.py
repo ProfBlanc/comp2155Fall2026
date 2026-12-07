@@ -1,6 +1,6 @@
 import threading, time
 
-time.per
+time.perf_counter()
 # execute tasks for {duration} seconds
 def monitor(duration):
     # set the start time
